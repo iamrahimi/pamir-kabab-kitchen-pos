@@ -1,6 +1,6 @@
-# Pamir Kabab House POS
+# Kabul Kabab House POS
 
-A beginner-friendly Java console point-of-sale application for a fictional Afghan kabab restaurant.
+A beginner-friendly Java point-of-sale application for a fictional Afghan kabab restaurant. The main version is a desktop Swing GUI; the original console version is still available.
 
 ## Features
 
@@ -11,32 +11,34 @@ A beginner-friendly Java console point-of-sale application for a fictional Afgha
 - Review the complete order and total before confirming.
 - Save each confirmed order as a timestamped text receipt in `receipts/`.
 - Cancel an order and return to the home screen.
+- Browse the menu and open previously saved receipts in the GUI.
+- Keep the console interface available with the `--cli` program argument.
 
 ## Package structure
 
-The base package is `com.iamsrahimi`. Each package matches its folder:
+The base package is `com.iamsrahimi.kabulkababhouse`. Each package matches its folder:
 
 ```text
-src/main/java/com/iamsrahimi/
+src/main/java/com/iamsrahimi/kabulkababhouse/
 ├── Main.java
 ├── model/       # Products, order, sizes, kabab types, and toppings
 ├── receipt/     # Receipt file creation
-└── ui/          # Customer-facing console menus and input
+└── ui/          # GUI screens, reusable product forms, and the console menu
 ```
 
 - `model` contains the business objects and pricing rules.
-- `ui` handles prompts, input validation, and screen display.
+- `ui` contains `MainFrame`, the product customization panels, the cart, menu and receipt-history screens, plus the original `ConsoleMenu`.
 - `receipt` saves confirmed orders to text files.
 - `Main` starts the application.
 
 ## Run in IntelliJ IDEA
 
-1. Open the `PamirKababHousePOS` folder or its `pom.xml` in IntelliJ IDEA and import it as a Maven project.
+1. Open the `KabulKababHousePOS` folder or its `pom.xml` in IntelliJ IDEA and import it as a Maven project.
 2. Set the project SDK to JDK 17 or later and allow IntelliJ to load the Maven project.
-3. Open `src/main/java/com/iamsrahimi/Main.java`.
-4. Click the green Run icon beside `main`.
+3. Open `src/main/java/com/iamsrahimi/kabulkababhouse/Main.java` and click the green Run icon beside `main` to launch the GUI.
+4. To launch the console version, add `--cli` under **Run → Edit Configurations → Program arguments**.
 
-The `receipts` folder is created in the working directory the first time an order is confirmed.
+The `receipts` folder is created in the Maven project root the first time an order is confirmed. The app looks upward from IntelliJ's working directory for `pom.xml`, then prints the full receipt path after checkout.
 
 ## Price notes
 

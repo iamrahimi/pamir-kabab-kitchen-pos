@@ -1,6 +1,6 @@
 # Starting Class Diagram
 
-The Java package prefix for the application is `com.iamsrahimi`.
+The Java package prefix for the application is `com.iamsrahimi.kabulkababhouse`.
 
 ```mermaid
 classDiagram
@@ -66,6 +66,14 @@ classDiagram
     }
     class ConsoleMenu
     class ReceiptWriter
+    class MainFrame
+    class OrderBuilderPanel
+    class PlateBuilderPanel
+    class DrinkBuilderPanel
+    class SideBuilderPanel
+    class OrderSummaryPanel
+    class ReceiptHistoryPanel
+    class MenuCatalogPanel
     class PlateSize {
         <<enumeration>>
         SMALL
@@ -104,4 +112,18 @@ classDiagram
     ConsoleMenu ..> Order
     ConsoleMenu ..> ReceiptWriter
     ReceiptWriter ..> Order
+    Main --> MainFrame
+    Main ..> ConsoleMenu
+    MainFrame *-- OrderBuilderPanel
+    MainFrame *-- OrderSummaryPanel
+    MainFrame *-- ReceiptHistoryPanel
+    MainFrame *-- MenuCatalogPanel
+    OrderBuilderPanel *-- PlateBuilderPanel
+    OrderBuilderPanel *-- DrinkBuilderPanel
+    OrderBuilderPanel *-- SideBuilderPanel
+    PlateBuilderPanel ..> KababPlate
+    DrinkBuilderPanel ..> Drink
+    SideBuilderPanel ..> MainSide
+    OrderSummaryPanel ..> Order
+    ReceiptHistoryPanel ..> ReceiptWriter
 ```
