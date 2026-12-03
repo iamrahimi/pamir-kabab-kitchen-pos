@@ -42,7 +42,7 @@ public class MainFrame extends JFrame {
     private JLabel statusLabel;
 
     public MainFrame() {
-        super("Kabul Kabab House — Point of Sale");
+        super("Pamir Kabab Kitchen — Point of Sale");
         setDefaultCloseOperation(DO_NOTHING_ON_CLOSE);
         setMinimumSize(new Dimension(1180, 760));
         setSize(1440, 900);
@@ -79,7 +79,7 @@ public class MainFrame extends JFrame {
         sidebar.setPreferredSize(new Dimension(220, 0));
         sidebar.setBorder(BorderFactory.createEmptyBorder(22, 14, 18, 14));
 
-        JLabel brand = new JLabel("<html><div style='text-align:center'><b>Kabul Kabab<br>House</b></div></html>",
+        JLabel brand = new JLabel("<html><div style='text-align:center'><b>Pamir Kabab<br>Kitchen</b></div></html>",
                 new AppIcon(AppIcon.Type.BRAND, java.awt.Color.WHITE, 30), SwingConstants.CENTER);
         brand.setForeground(java.awt.Color.WHITE);
         brand.setFont(Theme.SECTION);

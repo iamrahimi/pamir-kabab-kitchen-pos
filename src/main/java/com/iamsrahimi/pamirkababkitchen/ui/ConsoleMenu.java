@@ -34,7 +34,7 @@ public class ConsoleMenu {
             else if (choice == 2) viewSavedOrders();
             else running = false;
         }
-        System.out.println("\nThank you for visiting Kabul Kabab House. Tashakor!");
+        System.out.println("\nThank you for visiting pamir Kabab kitchen. Tashakor!");
     }
 
     private void viewSavedOrders() {
@@ -84,7 +84,7 @@ public class ConsoleMenu {
 
     private void printWelcome() {
         System.out.println("\n============================================================");
-        System.out.println("                 KABUL KABAB HOUSE");
+        System.out.println("                 PAMIR KABAB KITCHEN");
         System.out.println("            Afghan flavors, made your way");
         System.out.println("============================================================");
     }
