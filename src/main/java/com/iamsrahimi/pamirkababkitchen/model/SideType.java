@@ -1,4 +1,4 @@
-package com.iamsrahimi.pamirkababhouse.model;
+package com.iamsrahimi.pamirkababkitchen.model;
 
 public enum SideType {
     AFGHAN_FRIES("Afghan fries"), BOLANI("Bolani");

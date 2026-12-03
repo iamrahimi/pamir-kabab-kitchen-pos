@@ -1,7 +1,7 @@
-package com.iamsrahimi.pamirkababhouse.ui;
+package com.iamsrahimi.pamirkababkitchen.ui;
 
-import com.iamsrahimi.pamirkababhouse.model.Drink;
-import com.iamsrahimi.pamirkababhouse.model.DrinkSize;
+import com.iamsrahimi.pamirkababkitchen.model.Drink;
+import com.iamsrahimi.pamirkababkitchen.model.DrinkSize;
 
 import javax.swing.JButton;
 import javax.swing.JComboBox;

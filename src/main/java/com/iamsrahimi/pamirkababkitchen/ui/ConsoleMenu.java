@@ -1,7 +1,7 @@
-package com.iamsrahimi.pamirkababhouse.ui;
+package com.iamsrahimi.pamirkababkitchen.ui;
 
-import com.iamsrahimi.pamirkababhouse.model.*;
-import com.iamsrahimi.pamirkababhouse.receipt.ReceiptWriter;
+import com.iamsrahimi.pamirkababkitchen.model.*;
+import com.iamsrahimi.pamirkababkitchen.receipt.ReceiptWriter;
 
 import java.io.IOException;
 import java.math.RoundingMode;

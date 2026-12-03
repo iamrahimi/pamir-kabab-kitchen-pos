@@ -1,7 +1,7 @@
-package com.iamsrahimi.pamirkababhouse.ui;
+package com.iamsrahimi.pamirkababkitchen.ui;
 
-import com.iamsrahimi.pamirkababhouse.model.MainSide;
-import com.iamsrahimi.pamirkababhouse.model.SideType;
+import com.iamsrahimi.pamirkababkitchen.model.MainSide;
+import com.iamsrahimi.pamirkababkitchen.model.SideType;
 
 import javax.swing.JButton;
 import javax.swing.JLabel;

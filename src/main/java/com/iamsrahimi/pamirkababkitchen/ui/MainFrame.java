@@ -1,8 +1,8 @@
-package com.iamsrahimi.pamirkababhouse.ui;
+package com.iamsrahimi.pamirkababkitchen.ui;
 
-import com.iamsrahimi.pamirkababhouse.model.Order;
-import com.iamsrahimi.pamirkababhouse.model.Orderable;
-import com.iamsrahimi.pamirkababhouse.receipt.ReceiptWriter;
+import com.iamsrahimi.pamirkababkitchen.model.Order;
+import com.iamsrahimi.pamirkababkitchen.model.Orderable;
+import com.iamsrahimi.pamirkababkitchen.receipt.ReceiptWriter;
 
 import javax.swing.BorderFactory;
 import javax.swing.Box;
