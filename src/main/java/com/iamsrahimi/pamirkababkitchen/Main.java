@@ -18,7 +18,7 @@ public class Main {
 
         while (true) {
             System.out.println("\n====================================");
-            System.out.println("       KABUL KABAB HOUSE POS");
+            System.out.println("       PAMIR KABAB KITCHEN POS");
             System.out.println("====================================");
             System.out.println("1) Open graphical application");
             System.out.println("2) Open command-line application");
