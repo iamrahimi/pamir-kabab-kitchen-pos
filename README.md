@@ -1,4 +1,4 @@
-# Kabul Kabab House POS
+# Pamir Kabab House POS
 
 A beginner-friendly Java point-of-sale application for a fictional Afghan kabab restaurant. The main version is a desktop Swing GUI; the original console version is still available.
 
