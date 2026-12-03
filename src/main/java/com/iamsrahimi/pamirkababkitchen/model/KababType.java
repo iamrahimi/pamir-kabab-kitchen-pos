@@ -3,8 +3,8 @@ package com.iamsrahimi.pamirkababkitchen.model;
 public enum KababType {
     CHICKEN("Chicken"),
     BEEF("Beef"),
-    LAMB("Lamb"),
-    CHAPLI("Chapli");
+    LAMB("Lamb");
+
 
     private final String displayName;
 

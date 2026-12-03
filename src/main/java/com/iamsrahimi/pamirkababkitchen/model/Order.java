@@ -6,10 +6,15 @@ import java.util.List;
 
 public class Order {
     private final List<Orderable> items = new ArrayList<>();
+
     public void addItem(Orderable item) { if (item != null) items.add(item); }
+
     public List<Orderable> getItems() { return new ArrayList<>(items); }
+
     public boolean isEmpty() { return items.isEmpty(); }
+
     public void clear() { items.clear(); }
+
     public void removeItem(int index) { items.remove(index); }
 
     public BigDecimal getTotal() {
