@@ -1,4 +1,4 @@
-package com.iamsrahimi.kabulkababhouse.model;
+package com.iamsrahimi.pamirkababhouse.model;
 
 public enum ToppingCategory {
     MEAT("Extra kabab meat"),

@@ -1,6 +1,6 @@
-package com.iamsrahimi.kabulkababhouse.receipt;
+package com.iamsrahimi.pamirkababhouse.receipt;
 
-import com.iamsrahimi.kabulkababhouse.model.*;
+import com.iamsrahimi.pamirkababhouse.model.*;
 
 import java.io.IOException;
 import java.math.RoundingMode;

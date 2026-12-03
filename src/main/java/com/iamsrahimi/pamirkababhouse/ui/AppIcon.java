@@ -1,4 +1,4 @@
-package com.iamsrahimi.kabulkababhouse.ui;
+package com.iamsrahimi.pamirkababhouse.ui;
 
 import javax.swing.Icon;
 import java.awt.BasicStroke;

@@ -1,6 +1,6 @@
 # Starting Class Diagram
 
-The Java package prefix for the application is `com.iamsrahimi.kabulkababhouse`.
+The Java package prefix for the application is `pamirkababhouse`.
 
 ```mermaid
 classDiagram

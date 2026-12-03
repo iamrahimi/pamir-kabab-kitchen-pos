@@ -1,4 +1,4 @@
-package com.iamsrahimi.kabulkababhouse.model;
+package com.iamsrahimi.pamirkababhouse.model;
 
 import java.math.BigDecimal;
 import java.util.ArrayList;

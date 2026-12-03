@@ -1,7 +1,7 @@
-package com.iamsrahimi.kabulkababhouse;
+package com.iamsrahimi.pamirkababhouse;
 
-import com.iamsrahimi.kabulkababhouse.ui.ConsoleMenu;
-import com.iamsrahimi.kabulkababhouse.ui.MainFrame;
+import com.iamsrahimi.pamirkababhouse.ui.ConsoleMenu;
+import com.iamsrahimi.pamirkababhouse.ui.MainFrame;
 
 import javax.swing.SwingUtilities;
 import java.util.Scanner;
