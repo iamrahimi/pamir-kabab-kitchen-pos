@@ -1,6 +1,6 @@
 # Pamir Kabab House POS
 
-A beginner-friendly Java point-of-sale application for a fictional Afghan kabab restaurant. The main version is a console version; the desktop Swing GUI is still available.
+Pamir Kabab House POS is a beginner-friendly Java point-of-sale application for an Afghan kabab restaurant. Customers can customize kabab plates, drinks, and sides in the desktop GUI or command-line interface (CLI).
 
 ## Features
 
@@ -11,12 +11,12 @@ A beginner-friendly Java point-of-sale application for a fictional Afghan kabab 
 - Review the complete order and total before confirming.
 - Save each confirmed order as a timestamped text receipt in `receipts/`.
 - Cancel an order and return to the home screen.
-- Browse the menu and open previously saved receipts in the GUI.
-- Keep the console interface available with the `--cli` program argument.
+- Browse the menu and open previously saved receipts in either the GUI or CLI.
+- Choose GUI or CLI from the startup menu, or launch either directly with `--gui` or `--cli`.
 
 ## Package structure
 
-The base package is `pamirkababhouse`. Each package matches its folder:
+The base package is `com.iamsrahimi.pamirkababhouse`. Each package matches its folder:
 
 ```text
 src/main/java/com/iamsrahimi/pamirkababhouse/
@@ -33,10 +33,10 @@ src/main/java/com/iamsrahimi/pamirkababhouse/
 
 ## Run in IntelliJ IDEA
 
-1. Open the `PamirKababHousePOS` folder or its `pom.xml` in IntelliJ IDEA and import it as a Maven project.
+1. Open the `PamirKababHousePOS` project folder or its `pom.xml` in IntelliJ IDEA and import it as a Maven project.
 2. Set the project SDK to JDK 17 or later and allow IntelliJ to load the Maven project.
-3. Open `pamirkababhouse` and click the green Run icon beside `main` to launch the GUI.
-4. To launch the console version, add `--cli` under **Run → Edit Configurations → Program arguments**.
+3. Open `src/main/java/com/iamsrahimi/pamirkababhouse/Main.java` and click the green Run icon beside `main`.
+4. Choose GUI or CLI from the startup menu. To launch one mode directly, add `--gui` or `--cli` under **Run → Edit Configurations → Program arguments**.
 
 The `receipts` folder is created in the Maven project root the first time an order is confirmed. The app looks upward from IntelliJ's working directory for `pom.xml`, then prints the full receipt path after checkout.
 
