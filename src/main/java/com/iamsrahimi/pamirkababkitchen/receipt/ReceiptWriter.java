@@ -23,7 +23,7 @@ public class ReceiptWriter {
         Path path = receiptsDirectory.resolve(fileName);
         StringBuilder receipt = new StringBuilder();
         receipt.append("========================================\n");
-        receipt.append("          KABUL KABAB HOUSE\n");
+        receipt.append("          PAMIR KABAB KITCHEN\n");
         receipt.append("========================================\n");
         receipt.append("Order time: ").append(now.format(DISPLAY_TIME)).append("\n\n");
         int number = 1;
