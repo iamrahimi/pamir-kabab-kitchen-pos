@@ -1,6 +1,6 @@
 # Pamir Kabab House POS
 
-A beginner-friendly Java point-of-sale application for a fictional Afghan kabab restaurant. The main version is a desktop Swing GUI; the original console version is still available.
+A beginner-friendly Java point-of-sale application for a fictional Afghan kabab restaurant. The main version is a console version; the desktop Swing GUI is still available.
 
 ## Features
 
@@ -19,7 +19,7 @@ A beginner-friendly Java point-of-sale application for a fictional Afghan kabab 
 The base package is `pamirkababhouse`. Each package matches its folder:
 
 ```text
-src/main/java/com/iamsrahimi/kabulkababhouse/
+src/main/java/com/iamsrahimi/pamirkababhouse/
 ├── Main.java
 ├── model/       # Products, order, sizes, kabab types, and toppings
 ├── receipt/     # Receipt file creation
@@ -33,7 +33,7 @@ src/main/java/com/iamsrahimi/kabulkababhouse/
 
 ## Run in IntelliJ IDEA
 
-1. Open the `KabulKababHousePOS` folder or its `pom.xml` in IntelliJ IDEA and import it as a Maven project.
+1. Open the `PamirKababHousePOS` folder or its `pom.xml` in IntelliJ IDEA and import it as a Maven project.
 2. Set the project SDK to JDK 17 or later and allow IntelliJ to load the Maven project.
 3. Open `pamirkababhouse` and click the green Run icon beside `main` to launch the GUI.
 4. To launch the console version, add `--cli` under **Run → Edit Configurations → Program arguments**.
