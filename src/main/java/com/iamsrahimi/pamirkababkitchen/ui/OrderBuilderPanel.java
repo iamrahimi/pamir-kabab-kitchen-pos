@@ -1,6 +1,6 @@
-package com.iamsrahimi.pamirkababhouse.ui;
+package com.iamsrahimi.pamirkababkitchen.ui;
 
-import com.iamsrahimi.pamirkababhouse.model.Order;
+import com.iamsrahimi.pamirkababkitchen.model.Order;
 
 import javax.swing.BorderFactory;
 import javax.swing.JButton;
@@ -61,7 +61,7 @@ public class OrderBuilderPanel extends JPanel {
         top.add(tabs, BorderLayout.SOUTH);
         add(top, BorderLayout.NORTH);
 
-        Consumer<com.iamsrahimi.pamirkababhouse.model.Orderable> addItem = item -> {
+        Consumer<com.iamsrahimi.pamirkababkitchen.model.Orderable> addItem = item -> {
             order.addItem(item);
             onOrderChanged.run();
         };

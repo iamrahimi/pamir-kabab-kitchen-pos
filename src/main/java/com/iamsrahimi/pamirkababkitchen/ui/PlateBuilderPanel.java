@@ -1,11 +1,11 @@
-package com.iamsrahimi.pamirkababhouse.ui;
+package com.iamsrahimi.pamirkababkitchen.ui;
 
-import com.iamsrahimi.pamirkababhouse.model.KababPlate;
-import com.iamsrahimi.pamirkababhouse.model.KababType;
-import com.iamsrahimi.pamirkababhouse.model.PlateSize;
-import com.iamsrahimi.pamirkababhouse.model.ToppingCategory;
-import com.iamsrahimi.pamirkababhouse.model.ToppingOption;
-import com.iamsrahimi.pamirkababhouse.model.ToppingSelection;
+import com.iamsrahimi.pamirkababkitchen.model.KababPlate;
+import com.iamsrahimi.pamirkababkitchen.model.KababType;
+import com.iamsrahimi.pamirkababkitchen.model.PlateSize;
+import com.iamsrahimi.pamirkababkitchen.model.ToppingCategory;
+import com.iamsrahimi.pamirkababkitchen.model.ToppingOption;
+import com.iamsrahimi.pamirkababkitchen.model.ToppingSelection;
 
 import javax.swing.BorderFactory;
 import javax.swing.ButtonGroup;

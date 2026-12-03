@@ -1,4 +1,4 @@
-package com.iamsrahimi.pamirkababhouse.model;
+package com.iamsrahimi.pamirkababkitchen.model;
 
 import java.math.BigDecimal;
 
