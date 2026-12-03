@@ -16,7 +16,7 @@ A beginner-friendly Java point-of-sale application for a fictional Afghan kabab 
 
 ## Package structure
 
-The base package is `com.iamsrahimi.kabulkababhouse`. Each package matches its folder:
+The base package is `pamirkababhouse`. Each package matches its folder:
 
 ```text
 src/main/java/com/iamsrahimi/kabulkababhouse/
@@ -35,7 +35,7 @@ src/main/java/com/iamsrahimi/kabulkababhouse/
 
 1. Open the `KabulKababHousePOS` folder or its `pom.xml` in IntelliJ IDEA and import it as a Maven project.
 2. Set the project SDK to JDK 17 or later and allow IntelliJ to load the Maven project.
-3. Open `src/main/java/com/iamsrahimi/kabulkababhouse/Main.java` and click the green Run icon beside `main` to launch the GUI.
+3. Open `pamirkababhouse` and click the green Run icon beside `main` to launch the GUI.
 4. To launch the console version, add `--cli` under **Run → Edit Configurations → Program arguments**.
 
 The `receipts` folder is created in the Maven project root the first time an order is confirmed. The app looks upward from IntelliJ's working directory for `pom.xml`, then prints the full receipt path after checkout.

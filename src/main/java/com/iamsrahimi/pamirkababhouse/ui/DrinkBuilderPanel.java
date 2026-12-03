@@ -1,9 +1,8 @@
-package com.iamsrahimi.kabulkababhouse.ui;
+package com.iamsrahimi.pamirkababhouse.ui;
 
-import com.iamsrahimi.kabulkababhouse.model.Drink;
-import com.iamsrahimi.kabulkababhouse.model.DrinkSize;
+import com.iamsrahimi.pamirkababhouse.model.Drink;
+import com.iamsrahimi.pamirkababhouse.model.DrinkSize;
 
-import javax.swing.BorderFactory;
 import javax.swing.JButton;
 import javax.swing.JComboBox;
 import javax.swing.JLabel;

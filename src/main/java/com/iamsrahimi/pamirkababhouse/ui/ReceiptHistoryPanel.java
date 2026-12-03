@@ -1,6 +1,6 @@
-package com.iamsrahimi.kabulkababhouse.ui;
+package com.iamsrahimi.pamirkababhouse.ui;
 
-import com.iamsrahimi.kabulkababhouse.receipt.ReceiptWriter;
+import com.iamsrahimi.pamirkababhouse.receipt.ReceiptWriter;
 
 import javax.swing.BorderFactory;
 import javax.swing.DefaultListModel;

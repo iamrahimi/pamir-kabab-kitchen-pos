@@ -1,4 +1,4 @@
-package com.iamsrahimi.kabulkababhouse.model;
+package com.iamsrahimi.pamirkababhouse.model;
 
 import java.math.BigDecimal;
 
@@ -30,6 +30,7 @@ public enum ToppingOption {
     }
 
     public String getDisplayName() { return displayName; }
+
     public ToppingCategory getCategory() { return category; }
 
     public BigDecimal getFirstPortionPrice(PlateSize size) {

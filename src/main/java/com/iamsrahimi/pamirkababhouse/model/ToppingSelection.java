@@ -1,4 +1,4 @@
-package com.iamsrahimi.kabulkababhouse.model;
+package com.iamsrahimi.pamirkababhouse.model;
 
 import java.math.BigDecimal;
 
@@ -14,6 +14,7 @@ public class ToppingSelection {
     }
 
     public ToppingOption getOption() { return option; }
+
     public int getQuantity() { return quantity; }
 
     public BigDecimal getPrice(PlateSize size) {
