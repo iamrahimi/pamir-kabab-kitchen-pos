@@ -291,7 +291,7 @@ public class PlateBuilderPanel extends JPanel {
             case CHICKEN: return AppIcon.Type.CHICKEN;
             case BEEF: return AppIcon.Type.BEEF;
             case LAMB: return AppIcon.Type.LAMB;
-
+            case CHAPLI: return AppIcon.Type.CHAPLI;
             default: throw new IllegalArgumentException("Unsupported kabab type: " + type);
         }
     }
